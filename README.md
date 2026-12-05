@@ -39,7 +39,3 @@ Large binary dumps (`.jmap`, `.usmap`, `.umap`) were removed to keep the workspa
 - Engine version: Unreal Engine 5.7.4.
 
 See the `docs/` folder for detailed findings.
-
-## Provenance
-
-Imported from [squirelworks/sgs3modding](https://github.com/squirelworks/sgs3modding) at b16cc958f580d8dba7162fb4dc2b6d39ba5e5ccb on 2026-12-05. Earlier history lives in the original repository.
